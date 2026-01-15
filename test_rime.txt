@@ -1,0 +1,4 @@
+中	zhong	100
+忠	zhong	50
+终	zhong
+国	guo	200
